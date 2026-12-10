@@ -59,7 +59,7 @@ int main() {
     Stack<float> s2;
 
     s2.push(10.5);
-    s2.push(20.5);
+    s2.push(18.5);
 
     cout << "\nFloat Stack:" << endl;
     s2.display();
